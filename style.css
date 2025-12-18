@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Urbanist", sans-serif;
+  background-color: #fff;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+#header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+}
+
+#title{
+    width: 90%;
+}
+
+#title h1 {
+  font-size: 24px;
+  font-weight: 300;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+#nav_icons {
+  display: flex;
+  gap: 12px;
+}
+
+#nav_icons img {
+  padding: 8px;
+  cursor: pointer;
+}
+
+/* Category */
+#category {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 24px 64px;
+}
+
+#category p {
+  font-size: 16px;
+  font-weight: 300;
+  color: #4a4a4a;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+#category p:hover {
+  color: rgb(99, 99, 137);
+  cursor: pointer;
+  border-bottom: 2px solid rgb(99, 99, 137);
+}
+
+/* Arrow */
+.arrow {
+  border: solid black;
+  border-width: 0 2px 2px 0;
+  display: inline-block;
+  padding: 3px;
+  transform: rotate(45deg);
+  margin-left: 5px;
+}
+
+/* Banner */
+#banner {
+  margin-top: 20px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+#banner img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+
+.product-section {
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 24px;
+}
+
+.product-card {
+  text-align: center;
+}
+
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.image-wrapper:hover img {
+  transform: scale(1.05);
+}
+
+.badge {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.badge.sold {
+  background: #f2f2f2;
+  color: #333;
+}
+
+.badge.sale {
+  background: #000;
+  color: #fff;
+}
+
+.product-card h3 {
+  margin: 12px 0 6px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.price {
+  font-size: 14px;
+}
+
+.price span {
+  color: #999;
+  text-decoration: line-through;
+  margin-left: 6px;
+}
+
+
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  .image-wrapper img {
+    height: 220px;
+  }
+}
